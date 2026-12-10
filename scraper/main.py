@@ -12,6 +12,8 @@ from scrapers.hack2skill import Hack2SkillScraper
 from scrapers.hackerearth import HackerEarthScraper
 from scraper_utils import deduplicate_events
 
+import utils.transport
+import utils.session
 async def main():
     print("Starting the External Events Scraper...")
     
